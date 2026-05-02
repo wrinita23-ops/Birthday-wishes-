@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #ffe6f0;
+      margin: 0;
+    }
+    .page {
+      display: none;
+      padding: 20px;
+    }
+    .active {
+      display: block;
+    }
+    img {
+      width: 250px;
+      border-radius: 15px;
+      margin: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Birthday My Love ❤️</h1>
+  <img src="IMG-20260409-WA0000.jpg">
+  <p>Aj theke __ years age tui jonmi6ili...</p>
+  <button onclick="nextPage(2)">Next</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+  <h2>Click the button to memorise some memories 💞</h2>
+  <button onclick="nextPage(3)">Click Here</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+  <h2>Our Memories 📸</h2>
+  <img src="IMG-20260312-WA0023.jpg">
+  <img src="IMG-20260305-WA0006.jpg">
+  <img src="IMG-20260305-WA0001.jpg">
+  <img src="IMG-20260224-WA0000.jpg">
+  <br><br>
+  <button onclick="nextPage(4)">Next</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="page4">
+  <h2>Special Message 💌</h2>
+  <p>
+    Tui amar life er sobcheye special manush...  
+    Tor sathe thaka amar sobcheye boro happiness ❤️  
+    Ami chai amra sobsomoy evabei thaki 💖  
+    I love you so much 💕
+  </p>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+  let pages = document.querySelectorAll('.page');
+  pages.forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
